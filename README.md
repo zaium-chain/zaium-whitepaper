@@ -1,83 +1,59 @@
+# ZAIUM Whitepaper  
+**Decentralize power. Shape the future. Sustain the world — block by block.**
 
-<h1 align="center">ZAIUM Whitepaper</h1>
-
-<p align="center"><strong>
-Decentralize power. Shape the future. Sustain the world — block by block.
-</strong></p>
-
----
-
-## Overview
-
+## 🧩 Overview  
 This repository contains the **official whitepaper for the ZAIUM blockchain project**.  
-It outlines the vision, mission, architecture, tokenomics, security model and technical foundations of the ZAIUM protocol.
+It outlines the vision, mission, architecture, tokenomics, security model and foundational protocol design of ZAIUM.
 
-Both the English and Spanish versions of the whitepaper will be provided here, along with any future revisions.
+Both the English and Spanish versions of the whitepaper will be published here, along with future updates, revisions and historical versions.
 
 ---
 
-## Contents
-
+## 📄 Contents  
 - **Vision & Mission**  
 - **Economic Model (Tokenomics)**  
-- **Consensus Design**  
+- **Consensus Mechanism (PoW – SHA-256)**  
 - **Block Structure**  
-- **Transaction Structure**  
-- **Network Layer**  
-- **Security Considerations**  
-- **Governance & Upgrades**  
-- **Roadmap**  
-- **Use Cases & Future Expansion**
+- **Transaction Model (UTXO)**  
+- **Network Layer & P2P Architecture**  
+- **Security Principles**  
+- **Governance & Protocol Evolution**  
+- **Use Cases & Expansion Framework**
 
 ---
 
-## File Structure (planned)
+## 📁 File Structure (planned)
 
-zaium-whitepaper/ ├── whitepaper-en.pdf    # English version ├── whitepaper-es.pdf    # Spanish version ├── assets/              # Diagrams, charts, graphics ├── versions/            # Historical versions └── README.md            # This file
-
----
-
-## Development Roadmap
-
-### **Phase 1 — Draft (Q1 2025)**
-- Initial English version  
-- Architecture diagrams  
-- Tokenomics draft  
-
-### **Phase 2 — Review (Q2 2025)**
-- Technical review with protocol team  
-- Community feedback  
-- Spanish translation  
-
-### **Phase 3 — Release (Q3 2025)**
-- Final English & Spanish whitepapers  
-- Public publication on https://zaium.org  
-- PDF download links  
-
-### **Phase 4 — Updates (Q4 2025)**
-- Protocol changes alignment  
-- Security audits  
-- Additional ecosystem documentation  
+zaium-whitepaper/ ├── whitepaper-en.pdf        # English version ├── whitepaper-es.pdf        # Spanish version ├── assets/                  # Diagrams, charts, illustrations ├── versions/                # Historical releases └── README.md                # This file
 
 ---
 
-## License
+## 📘 Whitepaper Development  
+The ZAIUM whitepaper will evolve progressively and transparently.  
+Drafts, revisions and improvements will be shared openly in this repository.
 
-The ZAIUM whitepaper is published under the **Creative Commons Attribution 4.0 (CC BY 4.0)** license.
+The goals of the whitepaper process include:
 
-You are free to share and adapt the material as long as proper credit is given.
+- Define the technical foundations of ZAIUM  
+- Document consensus rules and economic parameters  
+- Formalize protocol-level decisions  
+- Provide clear references for developers, researchers and contributors  
+- Maintain public version history for full transparency  
+
+There are **no fixed release dates**, as development proceeds based on technical progress and community review.
 
 ---
 
-## Official Links
+## 📜 License  
+The ZAIUM whitepaper is released under the **Creative Commons Attribution 4.0 (CC BY 4.0)** license.  
+You may share, adapt and distribute the material as long as proper credit is given.
 
+---
+
+## 🌐 Official Links  
 - Website: https://zaium.org  
 - GitHub Organization: https://github.com/zaium-chain  
-- Twitter/X: https://twitter.com/zaiumchain  
+- X (Twitter): https://twitter.com/zaiumchain  
 - Telegram: https://t.me/zaiumchain  
 
----
-
-<p align="center">
-  <strong>ZAIUM — Building the future block by block.</strong>
-</p>
+**ZAIUM — Building the future, block by block.**
